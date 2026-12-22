@@ -1,0 +1,6 @@
+{
+  "name": "Magic Camera Pro",
+  "description": "Premium AI camera app with 100+ real-time GPU filters, live beauty, portrait mode, cinematic video, HDR, night photography, and smart auto color correction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
